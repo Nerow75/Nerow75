@@ -3,12 +3,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nerow75/Nerow75/main/assets/banner.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Nerow75/Nerow75/main/assets/banner-light.svg">
-  <img alt="NRW, Full-Stack Developer, available for an apprenticeship in October 2026" src="https://raw.githubusercontent.com/Nerow75/Nerow75/main/assets/banner.svg" width="100%">
+  <img alt="NRW, mobile and full stack developer, apprentice at Science One" src="https://raw.githubusercontent.com/Nerow75/Nerow75/main/assets/banner.svg" width="100%">
 </picture>
 
 <br><br>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-a--nerow.fr-FFD60A?style=flat-square&labelColor=0B0B0D)](https://a-nerow.fr)
+[![Portfolio](https://img.shields.io/badge/Portfolio-a--nerow.fr-FFD60A?style=flat-square&labelColor=0B0B0D)](https://www.a-nerow.fr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0B0D?style=flat-square&labelColor=0B0B0D)](https://www.linkedin.com/in/antoine-sillard/)
 [![X](https://img.shields.io/badge/X-nerowdev-0B0B0D?style=flat-square&labelColor=0B0B0D&logo=x&logoColor=EDEDF0)](https://x.com/nerowdev)
 [![Instagram](https://img.shields.io/badge/Instagram-nerow.dev-0B0B0D?style=flat-square&labelColor=0B0B0D&logo=instagram&logoColor=EDEDF0)](https://www.instagram.com/nerow.dev/)
@@ -18,8 +18,7 @@
 
 <br>
 
-> **Looking for a full-stack apprenticeship starting October 2026** to prepare a Bachelor's degree.
-> Based in Île-de-France, driving licence, open to backend, frontend, web and mobile roles.
+> I'm Antoine Sillard, known online as NRW, a mobile and full stack developer in Paris. I have been an apprentice at Science One since November 2026, for two years. On the side I build my own projects: Trackr, an app to track anime, manga, shows and films, the games One Destiny and Bansight, and Ludex, a PC game library. Everything is on https://www.a-nerow.fr
 
 ## whoami
 
@@ -33,7 +32,7 @@ I like problems that go all the way down: real-time state, offline sync, deploym
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[Trackr](https://apps.apple.com/fr/app/trackr/id6758639795)** | Anime, manga, series and movie tracker. Live on the App Store and Google Play in v2.1, with offline sync, achievements and in-app purchases. | React Native · Expo · Supabase |
+| **[Trackr](https://apps.apple.com/fr/app/trackr/id6758639795)** | Anime, manga, series and movie tracker. Live on the App Store and Google Play, with offline sync, achievements and in-app purchases. | React Native · Expo · Supabase |
 | **[Delzone](https://delzone.fr)** | Real-time multiplayer party game platform: Pictionary, Blind Test, Bluff and more. Web and mobile. | Next.js 16 · Socket.io · Redis · Supabase |
 | **[One Destiny](https://www.onedestiny.fr)** | Narrative roguelike, played straight in the browser. | Next.js 16 · React 19 · TypeScript |
 | **[HUB NRW](https://hub.a-nerow.fr)** | Observability dashboard for my self-hosted homelab: services, containers, metrics. | Next.js · Server Components · TypeScript |
@@ -114,12 +113,6 @@ I like problems that go all the way down: real-time state, offline sync, deploym
 ![PrestaShop](https://img.shields.io/badge/PrestaShop-0B0B0D?style=flat-square&logo=prestashop&logoColor=DF0067)
 ![WordPress](https://img.shields.io/badge/WordPress-0B0B0D?style=flat-square&logo=wordpress&logoColor=EDEDF0)
 
-## Writing
-
-I keep a set of notes on problems I hit in production and the fix I settled on. No tutorials, just what actually happened: orchestrating ten agents on one repo with isolated Git worktrees, why publishing an app is two jobs and not one, why an app you stop updating dies quietly.
-
-**[Read the notes →](https://a-nerow.fr/notes)** · [RSS](https://a-nerow.fr/feed.xml)
-
 ## Activity
 
 <div align="center">
@@ -135,7 +128,7 @@ I keep a set of notes on problems I hit in production and the fix I settled on. 
 ---
 
 <div align="center">
-<sub><b>Available for an apprenticeship from October 2026.</b> I usually answer within 24h.</sub>
+<sub>I usually answer within 24h.</sub>
 <br>
-<sub><a href="https://a-nerow.fr">a-nerow.fr</a> · <a href="mailto:contact@a-nerow.fr">contact@a-nerow.fr</a></sub>
+<sub><a href="https://www.a-nerow.fr">a-nerow.fr</a> · <a href="mailto:contact@a-nerow.fr">contact@a-nerow.fr</a></sub>
 </div>
