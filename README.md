@@ -24,7 +24,7 @@
 
 I build web and mobile applications end to end, from the backend to the interface, and I self-host most of what I ship on a NAS I administer myself: Docker, Traefik, reverse proxy, no managed platform.
 
-Two of my apps run in production with real users. Before that, 14 months of apprenticeship at **Turtlewet** as a CMS developer: PrestaShop and WordPress e-commerce sites for clients, custom modules, a 1.7 to 8 migration and technical SEO. Earlier still, two months in a hospital cybersecurity team at **Elsan**, working on security audits and an internal anti-phishing awareness campaign.
+Before Science One, I spent 14 months as an apprentice at **Turtlewet** as a CMS developer: a PrestaShop shop and a WordPress blog, custom modules, a 1.7 to 8 migration and technical SEO. Earlier still, two months in a hospital cybersecurity team at **Elsan**, working on security audits and an internal anti-phishing awareness campaign.
 
 I like problems that go all the way down: real-time state, offline sync, deployment, and the boring production details nobody writes tutorials about.
 
@@ -33,7 +33,7 @@ I like problems that go all the way down: real-time state, offline sync, deploym
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
 | **[Trackr](https://apps.apple.com/fr/app/trackr/id6758639795)** | Anime, manga, series and movie tracker. Live on the App Store and Google Play, with offline sync, achievements and in-app purchases. | React Native · Expo · Supabase |
-| **[Delzone](https://delzone.fr)** | Real-time multiplayer party game platform: Pictionary, Blind Test, Bluff and more. Web and mobile. | Next.js 16 · Socket.io · Redis · Supabase |
+| **[Delzone](https://www.a-nerow.fr/en/projects/delzone-site-jeu)** | On hold for now. Real-time multiplayer party game platform: Pictionary, Blind Test, Bluff and more. Web and mobile. | Next.js 16 · Socket.io · Redis · Supabase |
 | **[One Destiny](https://www.onedestiny.fr)** | Narrative roguelike, played straight in the browser. | Next.js 16 · React 19 · TypeScript |
 | **[HUB NRW](https://hub.a-nerow.fr)** | Observability dashboard for my self-hosted homelab: services, containers, metrics. | Next.js · Server Components · TypeScript |
 
